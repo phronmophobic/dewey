@@ -15,9 +15,6 @@
             GZIPOutputStream
             GZIPInputStream]))
 
-;; generic ubuntu ami
-(def ami "ami-0574da719dca65348")
-
 (def s3-creds
   (merge {}
          (when-let [profile (System/getProperty "AWS_PROFILE")]
