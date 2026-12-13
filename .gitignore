@@ -22,3 +22,8 @@ todo.org
 *.org
 /repos
 /etl
+/examples/cosmos
+examples/stats/*.jpg
+examples/stats/*.jpeg
+examples/stats/*.png
+/db
